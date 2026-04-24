@@ -24,3 +24,4 @@ A curated list of awesome open source and commercial MLOps platforms 🚀
  * [Sagemaker](https://aws.amazon.com/sagemaker/): Fully managed service that provides the ability to build, train, and deploy ML models quickly.
  * [Valohai](https://valohai.com/): Takes you from POC to production while managing the whole model lifecycle.
  * [ZenML](https://github.com/maiot-io/zenml): An extensible, open-source MLOps framework to create reproducible ML pipelines with a focus on automated metadata tracking, caching, and many integrations to other tools.
+ * [KubeStellar Console](https://console.kubestellar.io): Open source AI-powered multi-cluster Kubernetes dashboard for managing ML workloads across hybrid edge and cloud environments. Features GPU monitoring, benchmark streaming, and AI-guided cluster operations. CNCF Sandbox project.
